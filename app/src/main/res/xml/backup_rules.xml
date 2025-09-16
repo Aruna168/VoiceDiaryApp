@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include all files in the app's internal storage -->
+    <include domain="database" path="."/>
+    <exclude domain="file" path="audio/"/>
+</full-backup-content>

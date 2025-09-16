@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#6750A4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="design_default_color_primary">#6750A4</color>
+    
+    <!-- Therapy-inspired soothing colors -->
+    <color name="primary_blue">#6750A4</color>
+    <color name="primary_blue_dark">#4A3A7A</color>
+    <color name="primary_blue_light">#8B7BC4</color>
+    
+    <color name="secondary_green">#388E3C</color>
+    <color name="secondary_green_dark">#2E7D32</color>
+    <color name="secondary_green_light">#66BB6A</color>
+    
+    <color name="accent_orange">#FF9800</color>
+    <color name="accent_orange_dark">#F57C00</color>
+    <color name="accent_orange_light">#FFB74D</color>
+    
+    <color name="background_light">#FAFAFA</color>
+    <color name="background_dark">#121212</color>
+    
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+    
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    
+    <color name="divider">#E0E0E0</color>
+    <color name="divider_dark">#3E3E3E</color>
+    
+    <!-- Mood colors -->
+    <color name="mood_happy">#4CAF50</color>
+    <color name="mood_sad">#2196F3</color>
+    <color name="mood_angry">#F44336</color>
+    <color name="mood_calm">#9C27B0</color>
+    <color name="mood_excited">#FF9800</color>
+    <color name="mood_anxious">#FF5722</color>
+</resources>
